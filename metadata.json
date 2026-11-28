@@ -1,0 +1,6 @@
+{
+  "name": "ClearAir Saathi",
+  "description": "A GenAI-powered environmental social networking platform uniting live air quality intelligence, verified clean-air news, community discussions, pollution reporting, and sustainable lifestyle challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
